@@ -2,6 +2,12 @@
 
 ![Awesome Multi-Cloud Region Placement Banner](assets/banner.svg)
 
+<div align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</div>
+
 ## 📊 Sector Overview & Market Dynamics
 
 The **multi-cloud region placement & data residency market** is estimated at **$12–15B ARR (2026)**, growing at ~25% CAGR driven by sovereignty mandates (GDPR, India DPDP, Schrems II), latency-sensitive workloads, and regulatory compliance. The sector is **moderately concentrated**: the top 3 hyperscalers (AWS, Google Cloud, Azure) control ~65% of infrastructure spend, while specialized data-layer vendors (MongoDB, CockroachDB, PlanetScale, Neon, Turso) compete on developer experience and geo-partitioning granularity—no single winner-take-all dynamic yet, but strong platform network effects at the data layer.
@@ -103,3 +109,24 @@ Star the repo ⭐ if you find it useful!
 **Made for platform engineers, cloud architects, SREs, and open-source builders.** 🌍⚡🔒
 
 Let's make multi-cloud region placement and data sovereignty more open, declarative, and portable.
+
+---
+
+## 🌟 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multi-Cloud-Region-Placement&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multi-Cloud-Region-Placement&type=date&legend=top-left)
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multi-Cloud-Region-Placement&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multi-Cloud-Region-Placement&type=date&legend=top-left)
+
+---
+
+## ❤️ Support
+
+Thank you for checking out this curated list! If you find it useful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing
+- 📢 **Sharing** with your network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support helps keep this project alive and growing! 🚀
