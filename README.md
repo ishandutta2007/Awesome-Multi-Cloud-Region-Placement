@@ -35,7 +35,7 @@ The **multi-cloud region placement & data residency market** is estimated at **$
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[TiDB](https://github.com/pingcap/tidb)** | [![GitHub Repo stars](https://img.shields.io/github/stars/pingcap/tidb?style=social)](https://github.com/pingcap/tidb/stargazers) | Open-source distributed NewSQL and HTAP database utilizing SQL Placement Rules in `TiKV` to pin specific tables and partitions to designated geographic regions. |
 | **[Vitess](https://github.com/vitessio/vitess)** | [![GitHub Repo stars](https://img.shields.io/github/stars/vitessio/vitess?style=social)](https://github.com/vitessio/vitess/stargazers) | CNCF graduated database clustering system enabling cell-based multi-region MySQL sharding and latency-aware query routing. |
@@ -60,7 +60,7 @@ The **multi-cloud region placement & data residency market** is estimated at **$
 | **[Clusterpedia](https://github.com/clusterpedia-io/clusterpedia)** | [![GitHub Repo stars](https://img.shields.io/github/stars/clusterpedia-io/clusterpedia?style=social)](https://github.com/clusterpedia-io/clusterpedia/stargazers) | Unified multi-cluster resource synchronization, search, and topology visibility across clouds. |
 | **[KubeFleet](https://github.com/kubefleet-dev/kubefleet)** | [![GitHub Repo stars](https://img.shields.io/github/stars/kubefleet-dev/kubefleet?style=social)](https://github.com/kubefleet-dev/kubefleet/stargazers) | Open-source Kubernetes multi-cluster application management platform evaluating cluster capacity, affinity, and topology spread constraints for optimal regional placement. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link directly to each repo's stargazers page. Style: `social`, color: `white` (default).
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link directly to each repo's stargazers page. Style: `social`, color: `white` (default).
 
 ---
 
